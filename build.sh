@@ -3,6 +3,7 @@
 # Run From The Host
 
 CONTAINER=timecrack-php-fpm-1
+VERSION=$(grep -oP "APP_VERSION', '\\K[^']+" config/app.php)
 
 if [ "$(docker inspect -f '{{.State.Running}}' "$CONTAINER" 2>/dev/null)" != "true" ]; then
     echo "The $CONTAINER container is not running, start it with: docker compose up -d"
@@ -36,7 +37,7 @@ php artisan clear-compiled
 
 # Remove Various
 
-rm -f timecrack-0.0.0.zip
+rm -f timecrack-$VERSION.zip
 
 rm -f public/hot
 
@@ -44,7 +45,7 @@ find . -name ".DS_Store" -delete
 
 # Zip Files
 
-zip -r timecrack-0.0.0.zip . \
+zip -r timecrack-$VERSION.zip . \
     -x '.git/*' \
     -x '.idea/*' \
     -x '.run/*' \

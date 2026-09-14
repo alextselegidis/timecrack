@@ -1,7 +1,7 @@
 openapi: 3.0.3
 info:
   title: Timecrack API
-  version: 1.0.0
+  version: 1.0.1
   description: |
     REST API for Timecrack time tracking application powered by Laravel Orion. Authenticate using Bearer tokens generated from your account settings.
 

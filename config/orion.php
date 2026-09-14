@@ -22,7 +22,7 @@ return [
                 'name' => null,
                 'url' => null,
             ],
-            'version' => '1.0.0',
+            'version' => '1.0.1',
         ],
         'servers' => [
             ['url' => env('APP_URL').'/api', 'description' => 'Default Environment'],

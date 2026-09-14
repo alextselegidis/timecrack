@@ -1,6 +1,6 @@
 # Release Notes
 
-## [Unreleased]
+## [1.0.1] - 2026-09-14
 
 ### Added
 
@@ -22,9 +22,14 @@
   wide tables inside their card instead of stretching the page
 - Larger touch targets, sticky active timer and safe area padding on mobile devices
 - Allow pinch to zoom on mobile devices again
-- Derive the session and "remember me" cookie names from `APP_KEY` instead of `APP_URL`, so that two
-  installations on the same domain can no longer log each other out
+- Derive the session, "remember me" and `XSRF-TOKEN` cookie names from `APP_KEY` instead of `APP_URL`, so
+  that two installations on the same domain can no longer log each other out
 - Move the shared markup of the page head into a single `shared.head` view
+- Store the billable time of a tracking as whole minutes and round every duration to minutes exactly once, so
+  that the rows of the history, the dashboard and the CSV export always add up to their totals
+- Round every component on the same three step scale
+- Give every table the same look and put the application on a white canvas, with borders instead of grey
+  surfaces for separation
 
 ### Fixed
 
